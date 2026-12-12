@@ -14,7 +14,7 @@ My wife and I and our four kids are in the greater Portland area, and love the P
 
 ## 🛠️ Lately
 
-- [I built a pixel art wizard who lives on my blog](https://randseay.com/articles/i-built-a-pixel-art-wizard)
+- [I built a pixel art wizard who lives on my blog](https://randseay.com/articles/i-built-a-pixel-art-wizard), and [the blog's source](https://github.com/randseay/blog) (Next.js, React, TypeScript, Tailwind, MDX)
 - [My dotfiles](https://github.com/randseay/dotfiles), including the agent setup I use with Claude Code
 
 ## 📫 How to Reach Me
